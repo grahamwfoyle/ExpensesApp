@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Expenses</string>
+    <string name="total_spending">Total Spending</string>
+    <string name="all_time">All Time</string>
+    <string name="chart">Chart</string>
+    <string name="add_new_expense">Add New Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="delete_all_data">Delete All Data</string>
+    <string name="export_to_csv">Export to CSV</string>
+    <string name="help">Help</string>
+    <string name="delete_all_confirmation">This will remove all expense records.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="got_it">Got it</string>
+    <string name="description">Description</string>
+    <string name="amount">Amount</string>
+    <string name="date">Date</string>
+    <string name="select_date">Select Date</string>
+    <string name="no_data_to_export">No data to export</string>
+    <string name="exported_successfully">Exported successfully!</string>
+    <string name="export_failed">Export failed: %s</string>
+    <string name="how_to_use_expenses">How to use Expenses</string>
+    <string name="help_adding">➕ Adding Records\nTap the plus (+) button in the bottom right corner to record a new expense. You can select a date, enter an amount, and choose or type a description.</string>
+    <string name="help_filtering">📅 Filtering\nTap \'All Time\' (or the current filter name) at the top to filter your records by a specific month or an entire year. Use the \'X\' button to clear the filter.</string>
+    <string name="help_charts">📊 Charts\nTap the \'Chart\' button to see a visual breakdown of your spending for the currently selected period.</string>
+    <string name="help_edit_delete">✏️ Edit &amp; Delete\nTap any individual expense record in the list to edit its details or delete it entirely.</string>
+    <string name="help_exporting">💾 Exporting\nUse the three-dot menu in the top right corner to \'Export to CSV\'. This creates a file you can open in Excel or upload to your Google Drive.</string>
+    <string name="all_year">Year %d</string>
+</resources>
